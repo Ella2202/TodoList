@@ -1,0 +1,86 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; /* center vertically */
+  height: 100vh;
+  width: 100vw;
+  gap: 10px; /* smaller spacing for compact look */
+  font-family: Arial, sans-serif; /* clean font */
+  box-sizing: border-box; /* optional but safe */
+  margin: 0;              /* remove any default body margin */
+  padding: 0;
+}
+
+h2 {
+  margin: 0;
+  font-size: 24px;
+  text-align: center;
+}
+
+.create_form {
+  display: flex;
+  align-items: center;
+ 
+  gap: 0; /* remove gap so button touches input like in 2nd pic */
+  margin-bottom: 10px;
+   
+}
+
+.create_form input {
+  width: 300px;
+  padding: 10px;
+  border: 1px solid black; /* thinner border for cleaner look */
+  border-right: none; /* remove right border to merge with button */
+  border-radius: 5px 0 0 5px; /* rounded corners only on left */
+  outline: none;
+}
+
+.create_form button {
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+  border: 1px solid black; /* border to match input */
+  border-left: none;       /* remove left border to merge with input */
+  border-radius: 0 5px 5px 0; /* rounded corners only on right */
+}
+
+.home > div {
+  text-align: center; /* center "No Record" and todos */
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  width: 345px;
+  justify-content: space-between;
+  background-color: black;
+  color: white;
+  height: 35px;
+  padding: 2px 5px 2px 5px;
+  margin-top: 2px;
+}
+
+.checkbox{
+  display: flex;
+  align-items: center;
+}
+
+.checkbox .icon{
+  margin-right: 5px;
+  font-size: 15px;
+}
+
+.task div span{
+  margin: 0px 5px 0px 4px;
+
+}
+
+.task div .icon{
+  cursor: pointer;
+}
+
+.line_through{
+  text-decoration: line-through;
+}
